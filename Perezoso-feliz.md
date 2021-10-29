@@ -6,7 +6,17 @@ El perezoso feliz es un perezoso que esta bien chill con la vida y con su ritmo.
 
 Aquí tienes otra imagen de un perezoso feliz con +100 de carisma [Otro perezoso feliz y fachero](http://imgs.globovision.com/t1a8whVKHS2YdZVoZEFU3Guaar4=/847x0/smart/18e5c9f1b7f24c9b959ad37fd82f31ee)
 
-#Otros animales felices#
+- Propiedades del perezoso felis
+    - Es feliz
+    - Es fachero
+    - Sonrie
+    - Tiene chill
+    - Tiene flow
+    - Tiene carisma
+
+
+
+# Otros animales felices #
 
 | Animal       | Imagen         | Nivel de felicidad  |
 | ------------- |:-------------:| -----:|
